@@ -1,0 +1,1 @@
+"""Initialize the quickstart Django app module."""

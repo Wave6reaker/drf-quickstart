@@ -1,0 +1,1 @@
+"""Initialize migrations module for quickstart app."""

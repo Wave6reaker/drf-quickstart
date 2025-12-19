@@ -1,0 +1,1 @@
+"""Initialize the tutorial Django project module."""
